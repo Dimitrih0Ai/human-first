@@ -1,0 +1,21 @@
+{
+  "name": "human-first",
+  "interface": {
+    "displayName": "Human First"
+  },
+  "plugins": [
+    {
+      "name": "human-first",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Dimitrih0Ai/human-first.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

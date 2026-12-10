@@ -1,0 +1,28 @@
+{
+  "name": "human-first",
+  "version": "0.1.0",
+  "description": "Keeps human-facing output (copy, web design, slides, documents, images, media) from looking like generic AI output, without inventing facts.",
+  "author": {
+    "name": "Dimitri Horn",
+    "url": "https://github.com/Dimitrih0Ai"
+  },
+  "homepage": "https://github.com/Dimitrih0Ai/human-first",
+  "repository": "https://github.com/Dimitrih0Ai/human-first",
+  "license": "MIT",
+  "keywords": ["design", "copywriting", "web-design", "anti-patterns", "ai-slop"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Human First",
+    "shortDescription": "Human-facing output without generic AI patterns",
+    "longDescription": "Checks and rewrites copy, websites, slides, documents, images and media against documented AI patterns, without inventing facts.",
+    "developerName": "Dimitri Horn",
+    "category": "Productivity",
+    "capabilities": ["Instructions"],
+    "websiteURL": "https://github.com/Dimitrih0Ai/human-first",
+    "defaultPrompt": [
+      "Rewrite this text with human-first.",
+      "Audit this landing page with human-first.",
+      "Check this slide deck for generic AI patterns."
+    ]
+  }
+}

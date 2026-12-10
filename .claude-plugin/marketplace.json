@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "human-first",
-      "source": "./plugins/human-first",
+      "source": "./",
       "description": "Anti-pattern workflow for human-facing content: copy, web design, slides, documents, images and media.",
       "version": "0.1.0",
       "category": "design",
