@@ -1,5 +1,9 @@
 # Human First
 
+**An editor for AI output. It strikes the generic AI tells and never invents the facts.**
+
+![Before and after: a LinkedIn post full of AI tells, struck through and numbered, next to the Human First rewrite](assets/before-after.png)
+
 A skill for AI agents that keeps human-facing output from looking like generic AI output, without inventing facts to sound more convincing.
 
 It covers English and German copy, website UI and design, slides, documents, charts, images, logos, video and audio. Each area has its own reference file, and the agent loads only the one it needs.
@@ -38,13 +42,11 @@ npx skills add Dimitrih0Ai/human-first
 
 ## Before / after
 
-A LinkedIn post for a small design studio, rewritten with Human First:
-
-> **Before:** In today's fast-paced world, design is not just about aesthetics — it's about impact. 🚀 We're thrilled to announce our new workshop series! ✅ Seamless collaboration ✅ Cutting-edge methods ✅ Real results. Here's the kicker: it's free. Let that sink in. Thoughts?
+The example above is a LinkedIn post for a small design studio. Human First found nine patterns in one paragraph: a zeitgeist opener, a "not just X" contrast, a dash, emoji as decoration, "thrilled to announce", buzzwords as bullets, a claim with no evidence, staged suspense and engagement bait.
 
 > **After:** We're starting a new workshop series on design, and it's free to attend. Topic, dates and place: {{TODO}}. If you'd like to join, send us a message.
 
-Nine patterns in one paragraph: a zeitgeist opener, a "not just X" contrast, a dash, emoji as structure, "thrilled to announce", buzzwords, "Here's the kicker", "Let that sink in" and "Thoughts?". The rewrite keeps every fact. "Real results" is gone because nothing backed it, and the missing details are marked `{{TODO}}` instead of being made up.
+Every fact is kept. "Real results" is gone because nothing backed it, and the missing details are marked `{{TODO}}` instead of being made up.
 
 ## What it does
 
