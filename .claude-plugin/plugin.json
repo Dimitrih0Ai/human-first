@@ -2,9 +2,21 @@
   "name": "human-first",
   "version": "0.1.0",
   "description": "Anti-pattern workflow for human-facing content: copy (DE/EN), web design, slides, documents, charts, images, logos, video and audio. Avoids generic AI-looking defaults without inventing facts.",
-  "author": { "name": "Dimitri Horn", "url": "https://github.com/Dimitrih0Ai" },
+  "author": {
+    "name": "Dimitri Horn",
+    "url": "https://github.com/Dimitrih0Ai"
+  },
   "homepage": "https://github.com/Dimitrih0Ai/human-first",
   "repository": "https://github.com/Dimitrih0Ai/human-first",
   "license": "MIT",
-  "keywords": ["skill", "design", "copywriting", "ai-slop", "web-design", "anti-patterns", "german"]
+  "keywords": [
+    "skill",
+    "design",
+    "copywriting",
+    "ai-slop",
+    "web-design",
+    "anti-patterns",
+    "german"
+  ],
+  "icon": "./assets/icon.png"
 }
