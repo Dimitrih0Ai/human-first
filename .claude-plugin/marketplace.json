@@ -1,0 +1,12 @@
+{
+  "name": "human-first",
+  "owner": { "name": "Dimitri Horn", "url": "https://github.com/Dimitrih0Ai" },
+  "plugins": [
+    {
+      "name": "human-first",
+      "source": "./",
+      "description": "Anti-pattern workflow for human-facing content: copy, web design, slides, images and media.",
+      "version": "0.1.0"
+    }
+  ]
+}
