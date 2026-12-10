@@ -1,12 +1,15 @@
 {
   "name": "human-first",
+  "description": "Human First: a skill that keeps human-facing output (copy, web design, slides, images, media) from looking like generic AI output.",
   "owner": { "name": "Dimitri Horn", "url": "https://github.com/Dimitrih0Ai" },
   "plugins": [
     {
       "name": "human-first",
-      "source": "./",
-      "description": "Anti-pattern workflow for human-facing content: copy, web design, slides, images and media.",
-      "version": "0.1.0"
+      "source": "./plugins/human-first",
+      "description": "Anti-pattern workflow for human-facing content: copy, web design, slides, documents, images and media.",
+      "version": "0.1.0",
+      "category": "design",
+      "tags": ["design", "copywriting", "web-design", "anti-patterns", "ai-slop"]
     }
   ]
 }

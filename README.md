@@ -12,28 +12,40 @@ It covers German and English copy, website UI and design, slides, documents, cha
 - **Clusters, not single tells.** Web design is checked against eight combination fingerprints (for example the standard SaaS landing page, the icon card factory, the scroll template). One signal is a hint; three or four from one cluster mean recompose.
 - **No counter-uniform.** Swapping purple for beige or Inter for a display serif is not a fix. Alternatives have to come from the actual brand and content.
 - **Truth first.** Invented numbers, logos, testimonials and fake status badges are always blocked, whatever the style.
-- **Evidence levels.** Rules say whether they rest on a counted sample, repeated practitioner observation or design judgement. Sources are listed in `references/07-evidence-sources.md`.
+- **Evidence levels.** Rules say whether they rest on a counted sample, repeated practitioner observation or design judgement. Sources are listed in `plugins/human-first/skills/human-first/references/07-evidence-sources.md`.
 
 ## Install
 
-### Claude Code
+### Claude Code (plugin)
+
+Inside Claude Code:
 
 ```
 /plugin marketplace add Dimitrih0Ai/human-first
 /plugin install human-first@human-first
 ```
 
+Or from the shell:
+
+```bash
+claude plugin marketplace add Dimitrih0Ai/human-first
+claude plugin install human-first@human-first
+```
+
+Restart Claude Code afterwards. The skill is then available as `/human-first:human-first`, and Claude also loads it on its own when a task fits.
+
 Or copy the skill folder by hand:
 
 ```bash
 git clone https://github.com/Dimitrih0Ai/human-first.git
-cp -R human-first/skills/human-first ~/.claude/skills/human-first
+cp -R human-first/plugins/human-first/skills/human-first ~/.claude/skills/human-first
 ```
 
 ### Codex
 
 ```bash
-cp -R human-first/skills/human-first ~/.agents/skills/human-first
+git clone https://github.com/Dimitrih0Ai/human-first.git
+cp -R human-first/plugins/human-first/skills/human-first ~/.agents/skills/human-first
 ```
 
 Optionally add the lines from `AGENTS.global.example.md` to `~/.codex/AGENTS.md`. Call it with `$human-first` or let Codex pick it from the description.
@@ -55,23 +67,26 @@ A web audit ends in a fixed format: BLOCK, REWORK, WARN, CLUSTER, IDENTITY, COPY
 ## Structure
 
 ```
-skills/human-first/
-├── SKILL.md                         entry point and workflow
-├── references/
-│   ├── 00-core-rules.md             global priorities and rule strength
-│   ├── 01-writing-patterns.md       copy, DE and EN
-│   ├── 02-web-design-patterns.md    web design, authoritative rule set
-│   ├── 03-web-additional-signals.md extra web details (CSS values, patterns)
-│   ├── 04-slides-documents-charts.md
-│   ├── 05-images-logos.md
-│   ├── 06-video-audio-music.md
-│   ├── 07-evidence-sources.md       sources and how strong they are
-│   └── 08-integration-decisions.md
-└── sources/
-    └── original-ki-muster-katalog.md  full original research catalogue
+.claude-plugin/marketplace.json      marketplace entry
+plugins/human-first/
+├── .claude-plugin/plugin.json       plugin manifest
+└── skills/human-first/
+    ├── SKILL.md                         entry point and workflow
+    ├── references/
+    │   ├── 00-core-rules.md             global priorities and rule strength
+    │   ├── 01-writing-patterns.md       copy, DE and EN
+    │   ├── 02-web-design-patterns.md    web design, authoritative rule set
+    │   ├── 03-web-additional-signals.md extra web details (CSS values, patterns)
+    │   ├── 04-slides-documents-charts.md
+    │   ├── 05-images-logos.md
+    │   ├── 06-video-audio-music.md
+    │   ├── 07-evidence-sources.md       sources and how strong they are
+    │   └── 08-integration-decisions.md
+    └── sources/
+        └── original-ai-pattern-catalog.md full original research catalogue
 ```
 
-The rule files are written in German; the entry point and descriptions are in English.
+Everything is written in English. German example phrases and word lists stay in German, because they describe German text.
 
 ## Status
 
